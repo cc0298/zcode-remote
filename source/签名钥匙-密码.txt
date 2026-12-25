@@ -1,0 +1,4 @@
+钥匙文件: zcode-app.keystore
+密码: 4c56ybdhqgin29ra83vf
+
+以后给这个 App 升级必须用这把钥匙，删了就装不上新版（只能卸载重装，登录会掉）。

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      状态栏颜色 = ZCode 远程控制网页自己声明的主题色 #161616（网页里那行 theme-color）。
+      底色是深色，所以时间、电量这些字要白色才看得清。
+      注意：以后如果 ZCode 换了网页配色，这里要跟着改，否则顶上会露出一条色差。
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF161616</item>
+        <item name="android:statusBarColor">#FF161616</item>
+        <item name="android:navigationBarColor">#FF161616</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
